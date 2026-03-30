@@ -1,3 +1,3 @@
 function mostrarMensagem() {
-    alert("te amo fafar");
+    alert("te amo momo");
 }
